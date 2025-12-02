@@ -38,16 +38,16 @@ function App() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-blue-100 flex items-center justify-center p-8">
-      <div className="max-w-2xl w-full bg-white rounded-lg shadow-xl p-8">
-        <h1 className="text-4xl font-bold text-gray-900 text-center mb-4">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-blue-100 dark:from-gray-950 dark:to-gray-800 flex items-center justify-center p-8">
+      <div className="max-w-2xl w-full bg-white dark:bg-slate-800 rounded-lg shadow-xl ring-2 ring-blue-500 p-8">
+        <h1 className="text-4xl font-extrabold text-gray-900 dark:text-white text-center mb-4">
           Dad Joke Generator
         </h1>
-        <p className="text-lg text-gray-600 text-center mb-10">
+        <p className="text-lg text-gray-600 dark:text-gray-400 text-center mb-10">
           Click the button below to get a random dad joke.
         </p>
-        <div className="mb-4 p-4 bg-blue-50 rounded-lg">
-          <p className="text-lg font-semibold text-gray-800 mb-2">
+        <div className="mb-4 p-4 bg-blue-50 dark:bg-slate-700 rounded-lg">
+          <p className="text-lg font-semibold text-gray-800 dark:text-white mb-2">
             {joke}
           </p>
         </div>
@@ -63,8 +63,8 @@ function App() {
         >
           {clipboardButtonText}
         </button>
-        <p className="text-xs text-center text-gray-500 mt-20">
-          Powered by the <a href="https://icanhazdadjoke.com/" className="text-blue-600/80 hover:underline">I Can Haz Dad Joke</a> API
+        <p className="text-xs text-center text-gray-500 dark:text-gray-400 mt-20">
+          Powered by the <a href="https://icanhazdadjoke.com/" className="text-blue-500 hover:underline">I Can Haz Dad Joke</a> API
         </p>
       </div>
     </div>
